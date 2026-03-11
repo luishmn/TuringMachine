@@ -23,13 +23,17 @@ Este proyecto es una implementación visual e interactiva de una **máquina de T
 
 ### Capturas del proyecto
 
-> *Screenshots y GIF próximamente.*
+<div align="center">
 
-<!-- Una vez que tengas los archivos, crea la carpeta docs/screenshots/ y reemplaza esta sección:
 ![Interfaz principal](docs/screenshots/1_interfaz.png)
+
 ![Suma en proceso](docs/screenshots/2_proceso.gif)
-![Resultado](docs/screenshots/3_resultado.png)
--->
+
+| Antes | Después |
+|:-:|:-:|
+| ![Interfaz](docs/screenshots/1_interfaz.png) | ![Resultado](docs/screenshots/3_resultado.png) |
+
+</div>
 
 ---
 
@@ -148,7 +152,17 @@ This project is a visual and interactive implementation of a **3-tape Turing mac
 
 ### Screenshots
 
-> *Screenshots and GIF coming soon.*
+<div align="center">
+
+![Main interface](docs/screenshots/1_interfaz.png)
+
+![Addition in progress](docs/screenshots/2_proceso.gif)
+
+| Before | After |
+|:-:|:-:|
+| ![Interface](docs/screenshots/1_interfaz.png) | ![Result](docs/screenshots/3_resultado.png) |
+
+</div>
 
 ---
 
